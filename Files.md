@@ -16,3 +16,18 @@ An example code from ChatGPT that was used to have an example on how to use tens
 
 ### `UI_code.py`
 A file that was used to create a model UI using Tkinter and CustomTkinter before implementing the UI to `TestRunner.py`
+
+
+
+# Folders
+
+### Models
+A folder where AI models are stored so they can be used later for predictions
+
+### TrainingData
+A folder that contains all the images that have been used for the creation and training of this AI
+The folder is structured as follows:
+* Drawings         _Entire Technical Drawings for final testing and training_
+* Numbers          _Datasets of numbers for simple testing_
+    * Basics       _Numbers 0-9 - DIFFERENT: || SAME: font, size, position_
+    * Fonts        _Numbers 0-9 - DIFFERENT: font || SAME: size, position_
